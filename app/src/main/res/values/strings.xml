@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">GeoQuiz — Варіант 14</string>
+    <string name="quiz_title">GeoQuiz: Кібербезпека та Географія</string>
+    <string name="true_button">Правда</string>
+    <string name="false_button">Неправда</string>
+    <string name="next_button">Далі</string>
+    <string name="restart_button">Почати заново</string>
+    <string name="correct_toast">Правильно!</string>
+    <string name="incorrect_toast">Неправильно!</string>
+    <string name="score_label">Рахунок: %1$d / %2$d</string>
+    <string name="question_progress">Питання %1$d з %2$d</string>
+    <string name="quiz_finished_title">Тест завершено!</string>
+    <string name="quiz_finished_score">Ваш результат: %1$d з %2$d (%3$d%%)</string>
+    <string name="author_footer">Виконав: Тарас Мостовик • 1БС-23б • Вар. 14</string>
+
+    <string name="q_kyiv">Київ є столицею України та розташований на річці Дніпро.</string>
+    <string name="q_https">Протокол HTTPS використовує TLS для шифрування трафіку між клієнтом і сервером.</string>
+    <string name="q_oceans">Тихий океан є найменшим океаном на планеті Земля.</string>
+    <string name="q_hsts">Заголовок Strict-Transport-Security (HSTS) змушує браузер використовувати лише HTTPS.</string>
+    <string name="q_sha256">Функція хешування SHA-256 є оборотною і дозволяє легко відновити вихідний пароль.</string>
+    <string name="q_dnipro">Річка Дніпро протікає через три країни: Україну, Білорусь та Польщу.</string>
+    <string name="q_csp">Content-Security-Policy (CSP) допомагає запобігти атакам типу XSS у вебдодатках.</string>
+    <string name="q_carpathians">Найвища вершина Українських Карпат — гора Говерла (2061 м).</string>
+    <string name="q_android_sandbox">Кожен Android-додаток за замовчуванням працює в ізольованій пісочниці (Sandbox) з унікальним UID.</string>
+    <string name="q_black_sea">Чорне море з\'єднується зі Середземним морем через протоку Гібралтар.</string>
+    <string name="q_salt">Додавання криптографічної солі (salt) перед хешуванням захищає від атак райдужних таблиць.</string>
+    <string name="q_amazon">Річка Амазонка знаходиться в Південній Америці.</string>
+    <string name="q_xframe">Заголовок X-Frame-Options захищає вебсторінку від атак типу Clickjacking.</string>
+    <string name="q_sahara">Сахара є найбільшою гарячою пустелею світу.</string>
+    <string name="q_git_sha1">Git використовує криптографічні хеші для ідентифікації комітів та контролю цілісності історії.</string>
+    <string name="q_antarctica">Антарктида не має постійного корінного населення.</string>
+</resources>
+
